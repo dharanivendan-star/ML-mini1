@@ -1,0 +1,5 @@
+{
+  "name": "TrafficFlow AI",
+  "description": "A comprehensive machine learning project showcase for traffic volume prediction using Linear Regression, featuring interactive visualizations and real-time predictions.",
+  "requestFramePermissions": []
+}
